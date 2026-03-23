@@ -1,0 +1,14 @@
+{
+  "video1_mean_flow_mag": 0.4121470101501631,
+  "video1_max_mean_flow_mag": 0.505876898765564,
+  "video2_mean_flow_mag": 0.27702045894187427,
+  "video2_max_mean_flow_mag": 0.42789462208747864,
+  "video1_validation_mean_error": 0.09307537879794836,
+  "video1_validation_max_error": 0.25193142890930176,
+  "video2_validation_mean_error": 0.6534554213285446,
+  "video2_validation_max_error": 0.7559370994567871,
+  "partB_mean_corner_reproj_error_px": 0.1376708447933197,
+  "partB_max_corner_reproj_error_px": 0.3261856138706207,
+  "partB_mean_plane_error_m": 0.00019772340237977915,
+  "partB_max_plane_error_m": 0.00042920373380184174
+}

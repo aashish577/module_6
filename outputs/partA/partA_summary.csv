@@ -1,0 +1,3 @@
+video,mean_flow_magnitude,max_mean_flow_magnitude,validation_mean_error_px,validation_max_error_px,num_validation_points
+data/demo_videos/video_translation_motion.mp4,4.259238675456222,13.173958778381348,1.9660239070653915,2.353935480117798,4
+data/demo_videos/video_rotation_motion.mp4,0.38579906794769936,0.9136278629302979,4.343437314033508,5.610416889190674,4
